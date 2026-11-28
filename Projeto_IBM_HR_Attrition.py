@@ -6,11 +6,11 @@
 # 
 # **Prof. Jean Paul Barddal**
 # 
-# `Alexandre Hauffe`
-# 
-# `Nome aqui`
-# 
-# `Nome aqui`
+#`Alexandre Hauffe`
+
+#`Antony Gabriel Soares de Oliveira`
+
+#`Josué Telles Corrêa`
 # 
 # `Nome aqui`
 # 
